@@ -1,5 +1,5 @@
 import React from 'react'
-import {BrowserRouter,Routes,Route} from 'react-router-dom'
+import { Routes,Route, HashRouter } from 'react-router-dom'
 import Home from '../pages/Home'
 import Error from '../pages/Error'
 import ShowBooks from '../features/books/showBooks'
@@ -9,7 +9,7 @@ import EditBooks from './../features/books/editBooks';
 
 const Router = () => {
   return (
-    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <HashRouter >
     <NavLink />
       <Routes>
         <Route path='/' element={<Home />}/>
@@ -18,7 +18,7 @@ const Router = () => {
         <Route path='/edit-books' element={<EditBooks />}/>
         <Route path='*' element={<Error />}/>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
