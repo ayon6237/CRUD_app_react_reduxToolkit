@@ -1,0 +1,78 @@
+.all-center{
+    text-align: center;
+}
+.nav-link-style{
+    padding: 2rem;
+    margin-left: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header */
+.custom-table thead {
+  background: linear-gradient(45deg, #4CAF50, #2E7D32);
+  color: white;
+}
+
+.custom-table th {
+  padding: 12px;
+  text-align: left;
+  letter-spacing: 0.5px;
+}
+
+/* Body */
+.custom-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Zebra Striping */
+.custom-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Hover Effect */
+.custom-table tbody tr:hover {
+  background-color: #f1f1f1;
+  transition: 0.3s;
+}
+
+/* Rounded corners fix */
+.custom-table thead tr {
+  border-bottom: 2px solid #ddd;
+}
+
+
+.bg-color{
+  background-color: green;
+  width: 500px;
+  height: 300px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 0 auto;
+  margin-top: 30px;
+  font-size: 2rem;
+  border-radius: 20px;
+}
+
+.input-field{
+  padding: 1rem;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+}
